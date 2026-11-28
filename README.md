@@ -8,8 +8,8 @@
 **Course:** GMT 458 – Web GIS  
 **Academic Term:** Fall 2026  
 **Peer-Review Portal:** [https://gmt458.hacettepe.edu.tr/](https://gmt458.hacettepe.edu.tr/)  
-**GitHub Repository:** [https://github.com/begum-miray/GMT461-WEBGIS](https://github.com/begum-miray/GMT461-WEBGIS)  
-**Live Deployment (GitHub Pages):**
+**GitHub Repository:** [https://github.com/begum-miray/GMT458-WEBGIS](https://github.com/begum-miray/GMT458-WEBGIS)  
+**Live Deployment (GitHub Pages):** [https://begum-miray.github.io/GMT458-WEBGIS/](https://begum-miray.github.io/GMT458-WEBGIS/)
 
 ## 📌 Executive Summary
 
